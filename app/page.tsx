@@ -9,6 +9,7 @@ export default function DiscoverPage() {
       <div className="grid grid-cols-1 items-stretch gap-6 lg:grid-cols-[1.7fr_0.8fr]">
         <Spotlight />
         <BossCompanion />
+        <p>Than</p>
       </div>
     </main>
   );
